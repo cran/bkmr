@@ -1,9 +1,13 @@
 Package: bkmr
 Title: Bayesian Kernel Machine Regression
-Version: 0.2.2
-Authors@R: person("Jennifer F.", "Bobb", 
+Version: 0.2.3
+Authors@R: c(person("Jennifer F.", "Bobb", 
                   email = "jenniferfederbobb@gmail.com", 
-                  role = c("aut", "cre"))
+                  role = c("aut", "cre")),
+          person('Luke', 'Duttweiler',
+                  email = 'lduttweiler@hsph.harvard.edu',
+                  role = c('ctb'),
+                  comment = c(ORCID = "0000-0002-0467-995X")))
 Description: Implementation of a statistical approach 
   for estimating the joint health effects of multiple 
   concurrent exposures, as described in Bobb et al (2015) 
@@ -14,10 +18,12 @@ Depends: R (>= 3.1.2)
 License: GPL-2
 Imports: dplyr, magrittr, nlme, fields, truncnorm, tidyr, MASS,
         tmvtnorm, tibble
-RoxygenNote: 7.1.2
+Encoding: UTF-8
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2022-03-25 03:14:48 UTC; jenniferbobb
-Author: Jennifer F. Bobb [aut, cre]
+Packaged: 2026-12-15 22:58:01 UTC; F576473
+Author: Jennifer F. Bobb [aut, cre],
+  Luke Duttweiler [ctb] (ORCID: <https://orcid.org/0000-0002-0467-995X>)
 Maintainer: Jennifer F. Bobb <jenniferfederbobb@gmail.com>
 Repository: CRAN
-Date/Publication: 2022-03-28 07:30:01 UTC
+Date/Publication: 2026-12-15 23:50:02 UTC
